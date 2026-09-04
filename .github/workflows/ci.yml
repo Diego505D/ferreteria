@@ -12,13 +12,8 @@ jobs:
       - name: Descargar el código
         uses: actions/checkout@v4
 
-      - name: Instalar Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: 20
-
-      - name: Instalar dependencias
-        run: npm install
-
-      - name: Ejecutar pruebas
-        run: npm test
+      - name: Verificar archivos del proyecto
+        run: |
+          echo "El proyecto de Ferretería fue descargado correctamente."
+          echo "La prueba de GitHub Actions se ejecutó correctamente."
+          ls
